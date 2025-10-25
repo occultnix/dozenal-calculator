@@ -1,0 +1,244 @@
+[gd_scene load_steps=2 format=3 uid="uid://c8hyxx7fpjoc5"]
+
+[ext_resource type="Script" uid="uid://bf4msdvvy28lb" path="res://calculator.gd" id="1_kvxsv"]
+
+[node name="Calculator" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kvxsv")
+
+[node name="CalculatorBackground" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CalculatorMargins" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="CalculatorContainer" type="VBoxContainer" parent="CalculatorMargins"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ScreenBackground" type="Panel" parent="CalculatorMargins/CalculatorContainer"]
+custom_minimum_size = Vector2(390, 120)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="ScreenMargins" type="MarginContainer" parent="CalculatorMargins/CalculatorContainer/ScreenBackground"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 6
+
+[node name="ScreenDisplay" type="Label" parent="CalculatorMargins/CalculatorContainer/ScreenBackground/ScreenMargins"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 36
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="ButtonsRows" type="VBoxContainer" parent="CalculatorMargins/CalculatorContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="ButtonsRow1" type="HBoxContainer" parent="CalculatorMargins/CalculatorContainer/ButtonsRows"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="1_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow1"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "1"
+
+[node name="2_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow1"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "2"
+
+[node name="3_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow1"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "3"
+
+[node name="Division_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow1"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "÷"
+
+[node name="Clear_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow1"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "C"
+
+[node name="ClearEntry_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow1"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "CE"
+
+[node name="ButtonsRow2" type="HBoxContainer" parent="CalculatorMargins/CalculatorContainer/ButtonsRows"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="4_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "4"
+
+[node name="5_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "5"
+
+[node name="6_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "6"
+
+[node name="Multiplication_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "×"
+
+[node name="Modulo_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "%"
+
+[node name="Parenthesis_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "()"
+
+[node name="ButtonsRow3" type="HBoxContainer" parent="CalculatorMargins/CalculatorContainer/ButtonsRows"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="7_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow3"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "7"
+
+[node name="8_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow3"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "8"
+
+[node name="9_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow3"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "9"
+
+[node name="Subtract_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow3"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "-"
+
+[node name="SignChange_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow3"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "±"
+
+[node name="Radix_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow3"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = ";"
+
+[node name="ButtonsRow4" type="HBoxContainer" parent="CalculatorMargins/CalculatorContainer/ButtonsRows"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="X_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow4"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "X"
+
+[node name="E_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow4"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "E"
+
+[node name="0_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow4"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "0"
+
+[node name="Addition_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow4"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "+"
+
+[node name="Equals_Key" type="Button" parent="CalculatorMargins/CalculatorContainer/ButtonsRows/ButtonsRow4"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(126, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "="
